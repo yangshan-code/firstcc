@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm --version)",
+      "Bash(rustc --version)",
+      "Bash(cargo --version)",
+      "Bash(git --version)",
+      "Bash(mkdir -p ~/.ssh)",
+      "Bash(ssh-keygen -t ed25519 -C \"your_email@example.com\" -f ~/.ssh/id_ed25519 -N \"\")",
+      "Bash(ssh-keygen *2)",
+      "Bash(ssh-keygen *)",
+      "Bash(ssh *)",
+      "Bash(git init *)",
+      "Bash(git add *)",
+      "Bash(git remote *)",
+      "Bash(git push *)",
+      "Bash(git commit *)"
+    ]
+  }
+}
